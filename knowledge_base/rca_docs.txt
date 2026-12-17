@@ -1,0 +1,59 @@
+RCA - Application Downtime
+Application downtime was caused by a database connection failure. The issue was resolved by correcting the database connection configuration.
+
+RCA - Slow API Response
+API response time increased because of inefficient database queries. Adding appropriate indexes improved performance.
+
+RCA - Login Failure
+Users could not log in because the authentication token validation logic was incorrectly configured.
+
+RCA - Server Crash
+The production server crashed because memory consumption exceeded the available server capacity.
+
+RCA - Email Delivery Failure
+Password reset emails were not delivered because the SMTP credentials had expired.
+
+RCA - Database Timeout
+Database requests timed out because the connection pool reached its maximum connection limit.
+
+RCA - File Upload Failure
+File uploads failed because the configured upload size limit was smaller than the submitted files.
+
+RCA - Payment Failure
+Payment requests failed because the external payment gateway temporarily stopped responding.
+
+RCA - Deployment Failure
+The latest deployment failed because a required environment variable was missing from the production configuration.
+
+RCA - Website Performance
+Website loading time increased because large images were not compressed before deployment.
+
+RCA - API Authentication
+Unauthorized API requests were accepted because a middleware authentication check was missing.
+
+RCA - Data Inconsistency
+Duplicate customer records were created because the application did not validate unique email addresses.
+
+RCA - Notification Failure
+Users did not receive notifications because the background notification worker stopped processing jobs.
+
+RCA - Network Interruption
+Internal application requests failed because of an unstable network connection between two services.
+
+RCA - Scheduled Job Failure
+The daily report was not generated because the scheduled background job was disabled.
+
+RCA - Memory Leak
+Application memory usage increased continuously because unused objects were not properly released.
+
+RCA - Cache Invalidation
+Users received outdated information because the application cache was not cleared after database updates.
+
+RCA - SSL Certificate Expiry
+The website became inaccessible because its SSL certificate expired before renewal.
+
+RCA - Search Failure
+Search results were incomplete because the search indexing process had not processed recently added records.
+
+RCA - Prevention Process
+Every major production incident must include root cause, corrective action and preventive action documentation.

@@ -1,0 +1,59 @@
+Leave Policy - Annual Leave
+Employees receive 18 days of paid annual leave every calendar year.
+
+Leave Policy - Sick Leave
+Employees receive 12 days of sick leave annually.
+
+Leave Policy - Casual Leave
+Employees receive 6 days of casual leave every calendar year.
+
+Leave Policy - Public Holidays
+The company observes 12 official public holidays annually.
+
+Leave Policy - Leave Application
+Employees must submit planned leave requests at least 3 working days in advance.
+
+Leave Policy - Emergency Leave
+Employees must inform their reporting manager as soon as possible when taking emergency leave.
+
+Leave Policy - Leave Approval
+Managers generally approve or reject leave requests within 2 working days.
+
+Leave Policy - Medical Certificate
+A medical certificate is required for sick leave exceeding 3 consecutive working days.
+
+Leave Policy - Carry Forward
+Employees can carry forward a maximum of 5 unused annual leave days to the next calendar year.
+
+Leave Policy - Leave Encashment
+Eligible unused annual leave can be encashed according to company policy during separation.
+
+Leave Policy - Maternity Leave
+Eligible female employees receive 26 weeks of maternity leave according to applicable law.
+
+Leave Policy - Paternity Leave
+Eligible male employees receive 10 working days of paternity leave.
+
+Leave Policy - Half Day
+Employees can request a half-day leave for personal or medical reasons.
+
+Leave Policy - Leave Cancellation
+Approved leave can be cancelled by submitting a request to the reporting manager.
+
+Leave Policy - Unpaid Leave
+Employees may request unpaid leave when their paid leave balance is insufficient.
+
+Leave Policy - Weekend Holidays
+Weekly holidays falling during approved leave are excluded from leave balance deductions.
+
+Leave Policy - Leave Balance
+Employees can check their remaining leave balance through the HR portal.
+
+Leave Policy - Marriage Leave
+Employees are eligible for 5 working days of marriage leave once during their employment.
+
+Leave Policy - Bereavement Leave
+Employees can receive up to 5 working days of bereavement leave for immediate family emergencies.
+
+Leave Policy - Unauthorized Absence
+Absence without approval or proper notification may result in disciplinary action.

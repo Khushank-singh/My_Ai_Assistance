@@ -1,0 +1,62 @@
+Hiring Process - Interview Stages
+Candidates go through 5 stages: resume screening, technical round 1, technical round 2, managerial round and HR round.
+
+Hiring Process - Offer
+The offer letter is sent within 5 working days after the final round. A candidate has 7 days to accept the offer.
+
+Hiring Process - Referral Bonus
+Employees who refer a candidate that joins get a referral bonus of 25,000 rupees, paid after the new joiner completes 90 days.
+
+Hiring Process - Joining
+New joiners receive a laptop within one day of joining. HR sends the onboarding checklist two days before the joining date.
+
+Hiring Process - Resume Screening
+The recruitment team reviews resumes within 3 working days of application submission. Candidates must meet at least 60% of the listed job requirements.
+
+Hiring Process - Technical Round 1
+The first technical interview lasts 45 minutes and focuses on programming fundamentals, data structures and problem-solving.
+
+Hiring Process - Technical Round 2
+The second technical interview lasts 60 minutes and evaluates coding ability, project knowledge and system design basics.
+
+Hiring Process - Managerial Round
+The managerial interview evaluates teamwork, leadership, decision-making and ability to handle workplace challenges.
+
+Hiring Process - HR Round
+The HR interview covers salary expectations, notice period, communication skills and company policies.
+
+Hiring Process - Interview Scheduling
+Shortlisted candidates receive interview schedules at least 24 hours before the interview.
+
+Hiring Process - Interview Rescheduling
+Candidates must request interview rescheduling at least 12 hours before the scheduled interview.
+
+Hiring Process - Coding Assessment
+Technical candidates may be required to complete an online coding assessment within 90 minutes.
+
+Hiring Process - Assessment Criteria
+Coding assessments are evaluated based on correctness, efficiency, code readability and problem-solving approach.
+
+Hiring Process - Rejection Notification
+Candidates who are not selected receive an email notification within 7 working days after the final evaluation.
+
+Hiring Process - Background Verification
+Background verification begins after offer acceptance and usually takes 5 to 10 working days.
+
+Hiring Process - Required Documents
+Candidates must submit identity proof, educational certificates, previous employment documents and a recent photograph.
+
+Hiring Process - Internship Hiring
+Internship candidates complete resume screening, one technical interview and one HR discussion.
+
+Hiring Process - Experienced Hiring
+Experienced candidates must provide previous employment details and relevant project experience.
+
+Hiring Process - Offer Negotiation
+Candidates can discuss compensation with HR before accepting the official offer letter.
+
+Hiring Process - Probation Period
+New employees complete a probation period of 6 months, after which their performance is reviewed.
+
+Hiring Process - Joining Confirmation
+Candidates must confirm their joining date at least 3 working days before joining.
