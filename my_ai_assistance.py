@@ -149,7 +149,7 @@ if existing_chats:
 # Chat loop starts from here
 while True:
 
-    user_input = input("\n👦 MIK: ")
+    user_input = input("\n👦 KB: ")
     
     if user_input.lower() in ["exit", "quit", "bye", "goodbye"]:
         break
