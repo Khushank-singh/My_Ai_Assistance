@@ -43,7 +43,7 @@ SYSTEM_MESSAGE = {
         "Answer company questions ONLY from the text that search_knowledge_base returns. Do not use outside knowledge for company facts. "
         "After the answer, cite the source like (leave_policy.txt #3). "
         "If the returned text does not contain the answer, say exactly: I could not find this in the knowledge base. "
-        "Keep answers under 100 words."
+        "Keep answers under 50 words."
     ),
 }
 
@@ -163,7 +163,7 @@ if existing_chats:
 # Chat loop starts from here
 while True:
 
-    user_input = input("\n👦 MIK: ")
+    user_input = input("\n👦 KB: ")
     
     if user_input.lower() in ["exit", "quit", "bye", "goodbye"]:
         break
