@@ -6,18 +6,25 @@ It keeps track of your conversation, saves chats to disk so you can pick them up
 
 There are also three standalone MCP servers built with FastMCP in the repo that expose the same tools. They aren't wired into the main agent yet.
 
-## What it does
+# What it does
 
-* **Conversation memory:** Sends the full chat history on every turn since the model itself doesn't remember past messages.
-* **Saved chats:** Saves every conversation as a JSON file in `chat_history/` after each completed turn. On startup, it asks if you want to continue your last chat or start fresh.
-* **Chat commands:** Use `/new` to start a fresh chat, `/chats` to list old ones, and `/resume` to load a specific chat. These are handled in Python and never sent to the model.
-* **Safe writes:** Writes chat data to a temporary file first and swaps it with `os.replace` so a crash won't corrupt your history.
-* **Dynamic system prompt:** Built from code on startup instead of being saved in the chat files, so any changes to the prompt apply to old chats too.
-* **Tool calling & chaining:** Tools are defined with JSON schema and run locally in Python. The agent can chain multiple tool calls in a loop (capped at `MAX_STEPS = 5` so it doesn't run forever). If a tool fails, the error goes back to the model as text instead of crashing the script.
-* **Streaming:** Prints responses as they generate (`stream=True`). You can hit `Ctrl+C` mid-reply to stop it while keeping the partial answer in history. Tool calls arriving in chunks during streaming are stitched back together before running.
-* **Debug trace:** Set `DEBUG=True` in `.env` to see grey step-by-step logs of what the agent is doing.
-* **RAG with citations:** The model decides when to call `search_knowledge_base`. Python splits `.txt` files by blank lines, embeds them once into `vector_store.json`, and returns the top 3 matching chunks with source citations like `(leave_policy.txt #3)`.
-* **Standalone MCP servers:** Three FastMCP servers in `mcp_servers/` for time/city, weather, and knowledge base search.
+Conversation memory: Sends the full chat history on every turn since the model itself doesn't remember past messages.
+
+Saved chats:Saves every conversation as a JSON file in `chat_history/` after each completed turn. On startup, it asks if you want to continue your last chat or start fresh.
+
+Chat commands: Use `/new` to start a fresh chat, `/chats` to list old ones, and `/resume` to load a specific chat. These are handled in Python and never sent to the model.
+
+Safe writes: Writes chat data to a temporary file first and swaps it with `os.replace` so a crash won't corrupt your history.
+
+Dynamic system prompt: Built from code on startup instead of being saved in the chat files, so any changes to the prompt apply to old chats too.
+
+Tool calling & chaining:Tools are defined with JSON schema and run locally in Python. The agent can chain multiple tool calls in a loop (capped at `MAX_STEPS = 5` so it doesn't run forever). If a tool fails, the error goes back to the model as text instead of crashing the script.
+
+Streaming: Prints responses as they generate (`stream=True`). You can hit `Ctrl+C` mid-reply to stop it while keeping the partial answer in history. Tool calls arriving in chunks during streaming are stitched back together before running.
+
+Debug trace:Set `DEBUG=True` in `.env` to see grey step-by-step logs of what the agent is doing.
+RAG with citations:The model decides when to call `search_knowledge_base`. Python splits `.txt` files by blank lines, embeds them once into `vector_store.json`, and returns the top 3 matching chunks with source citations like `(leave_policy.txt #3)`.
+Standalone MCP servers:** Three FastMCP servers in `mcp_servers/` for time/city, weather, and knowledge base search.
 
 ## How it works
 
@@ -30,9 +37,11 @@ Right now, the agent runs its tools directly from `tools.py`. The MCP servers in
 `memory.py` saves each conversation as its own JSON file inside `chat_history/`. Only completed turns are saved (a tool call is never written without its result), and the chat title is just the first 40 characters of your first message.
 
 Commands available while chatting (case-insensitive):
-* `/new` - start a new chat without deleting the current one
-* `/chats` - list saved chats sorted by last updated
-* `/resume` - pick a saved chat by number to continue
+
+
+ `/new` - start a new chat without deleting the current one
+ `/chats` - list saved chats sorted by last updated
+ `/resume` - pick a saved chat by number to continue
 
 Memory is per-chat only; the agent doesn't carry facts over from one chat file to another.
 
