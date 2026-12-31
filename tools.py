@@ -3,20 +3,13 @@ from Utilities.utilities import log
 from rag import search
 import requests
 import json
-
-
-def get_current_time():
-    return datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-
+import long_term_memory
 
 def get_city_weather(city):
     url = f"https://wttr.in/{city}?format=3"
     response = requests.get(url, timeout=10)
     response.raise_for_status() #This will raise HTTPError if something goes wrong
     return response.text
-
-def get_user_city():
-    return "Bangalore"
 
 
 def search_knowledge_base(query):
@@ -39,16 +32,13 @@ def search_knowledge_base(query):
     return "\n\n".join(blocks)
 
 
+def remember_fact(fact):
+    long_term_memory.add_fact(fact)
+    return f"Saved: {fact}"
+
+
 #TOOLS = [{}, {}, {}]
 TOOLS = [
-    {
-        "type" : "function",
-        "function" : {
-            "name" : "get_current_time",
-            "description" : "Returns the current date and time as a formatted string.",
-            "parameters" : { "type" : "object", "properties" : {}},
-        },
-    },
     {
         "type" : "function",
         "function" : {
@@ -64,14 +54,6 @@ TOOLS = [
                 },
                 "required": ["city"]
             },
-        },
-    },
-    {
-        "type": "function",
-        "function": {
-            "name": "get_user_city",
-            "description": "Returns the city where the user lives. Use this when the user says 'my city', 'my Home', 'where I live' or 'my location' without naming the city.",
-            "parameters": {"type": "object", "properties": {}},
         },
     },
     {
@@ -93,14 +75,32 @@ TOOLS = [
             },
         },
     },
+    {
+        "type": "function",
+        "function": {
+            "name": "remember_fact",
+            "description": "Saves ONE lasting fact about the user, such as their name or how they like answers (short, detailed). "
+                           "Use it when the user tells you something about themselves that should be remembered in future chats. "
+                           "Do not use it for questions or one-time requests.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "fact": {
+                        "type": "string",
+                        "description": "The fact as a short sentence, like: User's name is Mazhar.",
+                    }
+                },
+                "required": ["fact"],
+            },
+        },
+    },
 ]
 
 
 FUNCTION_NAME_TO_FUNCTION_MAP = {
-    "get_current_time" : get_current_time,
     "get_city_weather" : get_city_weather,
-    "get_user_city" : get_user_city,
     "search_knowledge_base" : search_knowledge_base,
+    "remember_fact" : remember_fact,
 }
 
 
